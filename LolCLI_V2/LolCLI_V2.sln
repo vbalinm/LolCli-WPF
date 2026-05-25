@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LolCLI_V2", "LolCLI_V2\LolCLI_V2.csproj", "{816D8B95-E36B-43A0-ABE0-74877961BD2C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{816D8B95-E36B-43A0-ABE0-74877961BD2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{816D8B95-E36B-43A0-ABE0-74877961BD2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{816D8B95-E36B-43A0-ABE0-74877961BD2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{816D8B95-E36B-43A0-ABE0-74877961BD2C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DE2EE03-AD8A-4BD9-BCD5-30E1A6D3B6AA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\bin\Debug\champions2017_V2.txt
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\bin\Debug\LolCLI_V2.exe.config
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\bin\Debug\LolCLI_V2.exe
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\bin\Debug\LolCLI_V2.pdb
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\obj\Debug\LolCLI_V2.csproj.AssemblyReference.cache
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\obj\Debug\LolCLI_V2.csproj.CoreCompileInputs.cache
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\obj\Debug\LolCLI_V2.exe
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\obj\Debug\LolCLI_V2.pdb
+D:\SulisGyakorlas\Lol\LolCLI_V2\LolCLI_V2\obj\Debug\LolCLI_V2.exe.config
